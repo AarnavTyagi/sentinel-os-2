@@ -1,14 +1,14 @@
 import complaintsData from '@/data/complaints.json'
 import { mockRequest } from './api'
+import { getStorage, setStorage } from '@/utils/storage'
 
-/**
- * Complaint domain service. All functions read/mutate the local mock
- * dataset in-memory (module-level array, seeded from complaints.json)
- * rather than re-importing the JSON fresh each call — that's what lets
- * `updateComplaintStatus` actually persist a change for the rest of the
- * session, instead of every fetch silently reverting to the original file.
- */
-let complaintsStore = [...complaintsData.records]
+const STORAGE_KEY = 'sentinel_complaints'
+
+let complaintsStore = getStorage(STORAGE_KEY) || [...complaintsData.records]
+
+function persist() {
+  setStorage(STORAGE_KEY, complaintsStore)
+}
 
 function computeSummary() {
   const openCount = complaintsStore.filter((c) => c.status === 'open').length
@@ -60,6 +60,7 @@ export function updateComplaintStatus(id, newStatus) {
     ...complaintsStore.slice(index + 1),
   ]
 
+  persist()
   return mockRequest(updated, { delay: 350 })
 }
 
@@ -75,5 +76,6 @@ export function createComplaint(payload) {
     ...payload,
   }
   complaintsStore = [newComplaint, ...complaintsStore]
+  persist()
   return mockRequest(newComplaint, { delay: 400 })
 }

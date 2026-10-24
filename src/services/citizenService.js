@@ -1,14 +1,14 @@
 import citizensData from '@/data/citizens.json'
 import { mockRequest } from './api'
+import { getStorage, setStorage } from '@/utils/storage'
 
-/**
- * Citizen domain service. Like complaintService, this needs real
- * mutation (registering a new citizen) so it keeps an in-memory store
- * seeded from citizens.json, rather than reading the import directly —
- * a new registration must actually appear in the directory table for
- * the rest of the session without a page refresh.
- */
-let citizensStore = [...citizensData.records]
+const STORAGE_KEY = 'sentinel_citizens'
+
+let citizensStore = getStorage(STORAGE_KEY) || [...citizensData.records]
+
+function persist() {
+  setStorage(STORAGE_KEY, citizensStore)
+}
 
 function computeStats() {
   const total = citizensStore.length
@@ -59,5 +59,6 @@ export function registerCitizen({ name, email, phone, zone }) {
     registeredAt: new Date().toISOString(),
   }
   citizensStore = [newCitizen, ...citizensStore]
+  persist()
   return mockRequest(newCitizen, { delay: 400 })
 }
