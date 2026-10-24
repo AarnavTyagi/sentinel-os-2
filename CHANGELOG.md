@@ -1,0 +1,8 @@
+# Sentinel OS Mark-2: Changelog
+
+Everything changed since Version 1 (tagged `v1.0` in Git).
+
+| Feature | Version 1 | Mark-2 | Technology used | Why it is better |
+|---|---|---|---|---|
+| Version label | Sidebar said "Smart City Console" | Sidebar says "Mark-2" | React (JSX edit) | Easy to tell the two versions apart in a demo |
+| Data persistence | Complaints and citizens reset on every refresh | Data is saved and survives refresh | localStorage via a storage utility | Work is not lost, closer to a real system |
