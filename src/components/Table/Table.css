@@ -1,0 +1,116 @@
+/* src/components/Table/Table.css */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* ---------- Head ---------- */
+.table thead th {
+  text-align: left;
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-tertiary);
+  border-bottom: 1px solid var(--border-glass);
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  background: var(--bg-elevated);
+  z-index: 1;
+}
+
+.table__th-content {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.table__th--sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color var(--transition-fast);
+}
+
+.table__th--sortable:hover {
+  color: var(--text-secondary);
+}
+
+.table__sort-icons {
+  display: flex;
+  flex-direction: column;
+  line-height: 0;
+  margin-left: 2px;
+}
+
+.table__sort-icons svg {
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+  opacity: 0.4;
+  margin: -2px 0;
+}
+
+.table__sort-icon--active {
+  opacity: 1 !important;
+  color: var(--accent-primary) !important;
+}
+
+/* ---------- Body ---------- */
+.table tbody td {
+  padding: var(--space-4);
+  font-size: var(--fs-sm);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-glass);
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr {
+  transition: background var(--transition-fast);
+}
+
+.table tbody tr:hover {
+  background: var(--surface-glass-hover);
+}
+
+.table__row--clickable {
+  cursor: pointer;
+}
+
+/* ---------- States: loading / empty ---------- */
+.table__state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-12) var(--space-6);
+  color: var(--text-tertiary);
+  font-size: var(--fs-sm);
+}
+
+.table__state-icon {
+  font-size: 2rem;
+  opacity: 0.5;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .table thead th,
+  .table tbody td {
+    padding: var(--space-3);
+    font-size: var(--fs-xs);
+  }
+}

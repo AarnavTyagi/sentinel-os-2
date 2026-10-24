@@ -1,0 +1,150 @@
+/* src/assets/animations/keyframes.css
+   Central animation library for Sentinel OS. Imported once by
+   src/styles/animations.css. Respects prefers-reduced-motion.
+*/
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.35); }
+  50%      { box-shadow: 0 0 0 6px rgba(59, 130, 246, 0); }
+}
+
+@keyframes radarSweep {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes statusBlink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.35; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes progressFill {
+  from { width: 0%; }
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.96) translateY(6px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes overlayIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes toastSlideIn {
+  from { opacity: 0; transform: translateX(100%); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes toastSlideOut {
+  from { opacity: 1; transform: translateX(0); }
+  to   { opacity: 0; transform: translateX(100%); }
+}
+
+@keyframes sidebarCollapse {
+  from { width: var(--sidebar-width, 260px); }
+  to   { width: var(--sidebar-collapsed-width, 76px); }
+}
+
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes drawLine {
+  from { stroke-dashoffset: 1000; }
+  to   { stroke-dashoffset: 0; }
+}
+
+@keyframes rowStagger {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes tooltipFade {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes ringProgress {
+  from { stroke-dashoffset: var(--ring-circumference, 283); }
+}
+
+@keyframes countUpFlicker {
+  0%   { opacity: 0.4; }
+  50%  { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+@keyframes dropdownOpen {
+  from { opacity: 0; transform: scaleY(0.9); }
+  to   { opacity: 1; transform: scaleY(1); }
+}
+
+.anim-fade-in-up   { animation: fadeInUp 0.4s ease both; }
+.anim-fade-in      { animation: fadeIn 0.3s ease both; }
+.anim-pulse-glow   { animation: pulseGlow 2s ease-in-out infinite; }
+.anim-radar-sweep  { animation: radarSweep 3s linear infinite; }
+.anim-status-blink { animation: statusBlink 1.4s ease-in-out infinite; }
+.anim-spin         { animation: spin 0.8s linear infinite; }
+.anim-slide-in     { animation: slideInRight 0.35s ease both; }
+.anim-modal-in     { animation: modalIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-overlay-in   { animation: overlayIn 0.2s ease both; }
+.anim-toast-in     { animation: toastSlideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-toast-out    { animation: toastSlideOut 0.25s ease-in both; }
+.anim-page-enter   { animation: pageEnter 0.35s ease both; }
+.anim-tooltip      { animation: tooltipFade 0.15s ease both; }
+.anim-dropdown     { animation: dropdownOpen 0.18s ease both; transform-origin: top; }
+.anim-row-stagger  { animation: rowStagger 0.3s ease both; }
+
+.stagger-1 { animation-delay: 0.03s; }
+.stagger-2 { animation-delay: 0.06s; }
+.stagger-3 { animation-delay: 0.09s; }
+.stagger-4 { animation-delay: 0.12s; }
+.stagger-5 { animation-delay: 0.15s; }
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.03) 25%,
+    rgba(255, 255, 255, 0.08) 37%,
+    rgba(255, 255, 255, 0.03) 63%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.6s linear infinite;
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

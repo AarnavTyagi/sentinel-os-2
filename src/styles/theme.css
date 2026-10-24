@@ -1,0 +1,46 @@
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-base: #0B0F1A;
+  --bg-elevated: #10151F;
+  --bg-sunken: #070A11;
+
+  --surface-glass: rgba(255, 255, 255, 0.04);
+  --surface-glass-hover: rgba(255, 255, 255, 0.06);
+  --surface-glass-active: rgba(255, 255, 255, 0.08);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-glass-strong: rgba(255, 255, 255, 0.14);
+
+  --text-primary: #E6EAF2;
+  --text-secondary: #8B95A7;
+  --text-tertiary: #5B6478;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-base: #F3F5F9;
+  --bg-elevated: #FFFFFF;
+  --bg-sunken: #E7EAF0;
+
+  --surface-glass: rgba(11, 15, 26, 0.03);
+  --surface-glass-hover: rgba(11, 15, 26, 0.05);
+  --surface-glass-active: rgba(11, 15, 26, 0.08);
+  --border-glass: rgba(11, 15, 26, 0.08);
+  --border-glass-strong: rgba(11, 15, 26, 0.14);
+
+  --text-primary: #10151F;
+  --text-secondary: #4A5266;
+  --text-tertiary: #7C8496;
+
+  --shadow-sm: 0 1px 2px rgba(16, 21, 31, 0.06);
+  --shadow-md: 0 4px 16px rgba(16, 21, 31, 0.08);
+  --shadow-lg: 0 12px 32px rgba(16, 21, 31, 0.12);
+}
+
+html,
+body {
+  background-color: var(--bg-base);
+  transition: background-color var(--transition-slow), color var(--transition-slow);
+}

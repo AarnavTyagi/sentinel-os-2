@@ -1,0 +1,98 @@
+{
+  "weeklyTrendPercent": -3,
+  "facilities": [
+    {
+      "id": "HSP-01",
+      "name": "Sentinel City General Hospital",
+      "zone": "Sector 12",
+      "position": [30.7461, 76.7862],
+      "totalBeds": 320,
+      "availableBeds": 47,
+      "icuAvailable": 6,
+      "departments": [
+        { "name": "General Medicine", "occupied": 96 },
+        { "name": "Surgery", "occupied": 58 },
+        { "name": "ICU", "occupied": 34 },
+        { "name": "Pediatrics", "occupied": 41 },
+        { "name": "Maternity", "occupied": 44 }
+      ]
+    },
+    {
+      "id": "HSP-02",
+      "name": "Riverside Community Hospital",
+      "zone": "Sector 22",
+      "position": [30.7205, 76.7691],
+      "totalBeds": 180,
+      "availableBeds": 62,
+      "icuAvailable": 9,
+      "departments": [
+        { "name": "General Medicine", "occupied": 48 },
+        { "name": "Surgery", "occupied": 22 },
+        { "name": "ICU", "occupied": 15 },
+        { "name": "Pediatrics", "occupied": 20 },
+        { "name": "Maternity", "occupied": 13 }
+      ]
+    },
+    {
+      "id": "HSP-03",
+      "name": "Northgate Trauma Center",
+      "zone": "Sector 34",
+      "position": [30.7589, 76.7534],
+      "totalBeds": 140,
+      "availableBeds": 8,
+      "icuAvailable": 1,
+      "departments": [
+        { "name": "Emergency", "occupied": 52 },
+        { "name": "Surgery", "occupied": 38 },
+        { "name": "ICU", "occupied": 27 },
+        { "name": "General Medicine", "occupied": 15 }
+      ]
+    },
+    {
+      "id": "HSP-04",
+      "name": "Sunrise Women & Children's Hospital",
+      "zone": "Sector 9",
+      "position": [30.7332, 76.8012],
+      "totalBeds": 110,
+      "availableBeds": 34,
+      "icuAvailable": 5,
+      "departments": [
+        { "name": "Maternity", "occupied": 41 },
+        { "name": "Pediatrics", "occupied": 25 },
+        { "name": "ICU", "occupied": 6 },
+        { "name": "General Medicine", "occupied": 4 }
+      ]
+    },
+    {
+      "id": "HSP-05",
+      "name": "Eastbrook Multi-Specialty Hospital",
+      "zone": "Sector 17",
+      "position": [30.7418, 76.8103],
+      "totalBeds": 260,
+      "availableBeds": 91,
+      "icuAvailable": 14,
+      "departments": [
+        { "name": "General Medicine", "occupied": 72 },
+        { "name": "Surgery", "occupied": 45 },
+        { "name": "ICU", "occupied": 19 },
+        { "name": "Pediatrics", "occupied": 18 },
+        { "name": "Maternity", "occupied": 15 }
+      ]
+    },
+    {
+      "id": "HSP-06",
+      "name": "Westfield District Hospital",
+      "zone": "Sector 45",
+      "position": [30.7096, 76.7756],
+      "totalBeds": 95,
+      "availableBeds": 11,
+      "icuAvailable": 2,
+      "departments": [
+        { "name": "General Medicine", "occupied": 38 },
+        { "name": "Surgery", "occupied": 24 },
+        { "name": "ICU", "occupied": 12 },
+        { "name": "Emergency", "occupied": 10 }
+      ]
+    }
+  ]
+}

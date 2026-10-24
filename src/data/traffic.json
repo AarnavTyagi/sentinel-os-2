@@ -1,0 +1,79 @@
+{
+  "avgResponseTimeMinutes": 14,
+  "weeklyTrendPercent": 12,
+  "weeklyTrend": [
+    { "name": "Mon", "incidents": 9 },
+    { "name": "Tue", "incidents": 14 },
+    { "name": "Wed", "incidents": 11 },
+    { "name": "Thu", "incidents": 18 },
+    { "name": "Fri", "incidents": 23 },
+    { "name": "Sat", "incidents": 16 },
+    { "name": "Sun", "incidents": 7 }
+  ],
+  "incidents": [
+    {
+      "id": "TRF-01",
+      "zone": "Sector 34 Intersection",
+      "position": [30.7589, 76.7534],
+      "description": "Multi-vehicle collision blocking two lanes, emergency response on site.",
+      "severity": "danger",
+      "reportedAt": "2026-07-30T07:45:00.000Z"
+    },
+    {
+      "id": "TRF-02",
+      "zone": "Ring Road Flyover",
+      "position": [30.7412, 76.7623],
+      "description": "Heavy congestion due to ongoing lane maintenance work.",
+      "severity": "warning",
+      "reportedAt": "2026-07-30T06:30:00.000Z"
+    },
+    {
+      "id": "TRF-03",
+      "zone": "MG Road Junction",
+      "position": [30.7355, 76.7789],
+      "description": "Signal malfunction causing minor delays, technician dispatched.",
+      "severity": "info",
+      "reportedAt": "2026-07-30T08:10:00.000Z"
+    },
+    {
+      "id": "TRF-04",
+      "zone": "Sector 22 Market Road",
+      "position": [30.7205, 76.7691],
+      "description": "Illegal roadside parking narrowing two-way traffic to a single lane.",
+      "severity": "warning",
+      "reportedAt": "2026-07-29T18:20:00.000Z"
+    },
+    {
+      "id": "TRF-05",
+      "zone": "Highway Exit 12",
+      "position": [30.7674, 76.7458],
+      "description": "Overturned cargo truck, full closure of the exit ramp.",
+      "severity": "danger",
+      "reportedAt": "2026-07-30T05:15:00.000Z"
+    },
+    {
+      "id": "TRF-06",
+      "zone": "Sector 17 Metro Station",
+      "position": [30.7418, 76.8103],
+      "description": "Heavy pedestrian crossing volume during peak hours, minor slowdowns.",
+      "severity": "info",
+      "reportedAt": "2026-07-30T09:00:00.000Z"
+    },
+    {
+      "id": "TRF-07",
+      "zone": "Sector 9 School Zone",
+      "position": [30.7332, 76.8012],
+      "description": "Congestion during school dismissal, patrol officer deployed.",
+      "severity": "warning",
+      "reportedAt": "2026-07-29T15:40:00.000Z"
+    },
+    {
+      "id": "TRF-08",
+      "zone": "Riverside Bridge",
+      "position": [30.7096, 76.7756],
+      "description": "Partial lane closure for structural inspection.",
+      "severity": "info",
+      "reportedAt": "2026-07-28T11:00:00.000Z"
+    }
+  ]
+}

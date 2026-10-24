@@ -1,0 +1,74 @@
+/* src/layouts/MainLayout.css */
+
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-base);
+}
+
+.main-layout__content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-layout__navbar-row {
+  display: flex;
+  align-items: stretch;
+}
+
+.main-layout__mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  flex-shrink: 0;
+  color: var(--text-secondary);
+  font-size: 1.3rem;
+  border-right: 1px solid var(--border-glass);
+}
+
+.main-layout__navbar-row .navbar {
+  flex: 1;
+}
+
+.main-layout__main {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* ---------- Mobile scrim behind the drawer ---------- */
+.main-layout__scrim {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 10, 17, 0.6);
+  z-index: 9; /* just below --z-sidebar so the drawer stays above it */
+}
+
+/* ---------- Toast stack ---------- */
+.main-layout__toast-stack {
+  position: fixed;
+  top: calc(var(--navbar-height) + var(--space-4));
+  right: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  z-index: var(--z-toast);
+}
+
+/* ---------- Responsive: sidebar becomes a drawer below 1024px ---------- */
+@media (max-width: 1024px) {
+  .main-layout__mobile-toggle {
+    display: flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .main-layout__toast-stack {
+    top: auto;
+    bottom: var(--space-4);
+    left: var(--space-4);
+    right: var(--space-4);
+  }
+}

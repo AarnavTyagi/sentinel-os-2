@@ -1,0 +1,88 @@
+/* src/pages/Analytics/Analytics.css */
+
+.analytics {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-6);
+}
+
+/* ---------- Header: range tabs + export ---------- */
+.analytics__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.analytics__range-tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-md);
+}
+
+.analytics__range-tab {
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  color: var(--text-secondary);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.analytics__range-tab:hover {
+  color: var(--text-primary);
+}
+
+.analytics__range-tab--active {
+  background: var(--accent-gradient);
+  color: #fff;
+}
+
+/* ---------- Stat row ---------- */
+.analytics__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+/* ---------- Two-up chart row ---------- */
+.analytics__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .analytics__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .analytics__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .analytics {
+    padding: var(--space-4);
+    gap: var(--space-4);
+  }
+
+  .analytics__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .analytics__range-tabs {
+    justify-content: center;
+  }
+}

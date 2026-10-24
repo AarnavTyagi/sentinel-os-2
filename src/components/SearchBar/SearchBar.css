@@ -1,0 +1,82 @@
+/* src/components/SearchBar/SearchBar.css */
+
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 360px;
+}
+
+.search-bar__icon {
+  position: absolute;
+  left: var(--space-3);
+  color: var(--text-tertiary);
+  pointer-events: none;
+  font-size: 1rem;
+}
+
+.search-bar input {
+  width: 100%;
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.search-bar input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  background: var(--surface-glass-active);
+  box-shadow: 0 0 0 3px var(--accent-primary-muted);
+}
+
+.search-bar__clear {
+  position: absolute;
+  right: var(--space-2);
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--text-tertiary);
+  font-size: 0.9rem;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.search-bar__clear:hover {
+  background: var(--surface-glass-hover);
+  color: var(--text-primary);
+}
+
+/* ---------- Sizes ---------- */
+.search-bar--sm input {
+  height: 34px;
+  padding: 0 var(--space-8) 0 calc(var(--space-3) * 2 + 12px);
+  font-size: var(--fs-xs);
+}
+
+.search-bar--md input {
+  height: 40px;
+  padding: 0 var(--space-8) 0 calc(var(--space-3) * 2 + 14px);
+  font-size: var(--fs-sm);
+}
+
+.search-bar--lg input {
+  height: 46px;
+  padding: 0 var(--space-8) 0 calc(var(--space-3) * 2 + 16px);
+  font-size: var(--fs-md);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .search-bar {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,70 @@
+/* src/pages/Traffic/Traffic.css */
+
+.traffic {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-6);
+}
+
+/* ---------- Stat row ---------- */
+.traffic__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+/* ---------- Map + zone breakdown row ---------- */
+.traffic__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: var(--space-5);
+}
+
+.traffic__map-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Zone cell (table) ---------- */
+.traffic__zone-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: var(--fw-medium);
+}
+
+.traffic__zone-cell svg {
+  color: var(--text-tertiary);
+  font-size: 0.9rem;
+}
+
+/* ---------- Loading state (pre-data-arrival) ---------- */
+.traffic__loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1200px) {
+  .traffic__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .traffic__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .traffic {
+    padding: var(--space-4);
+    gap: var(--space-4);
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "weeklyTrendPercent": 8,
+  "records": [
+    {
+      "id": "CMP-0001",
+      "title": "Broken streetlight on MG Road",
+      "citizenName": "Ravi Kumar",
+      "category": "Utilities",
+      "status": "open",
+      "createdAt": "2026-07-24T09:15:00.000Z",
+      "description": "The streetlight near the MG Road bus stop has been non-functional for over a week, making the crossing unsafe after dark."
+    },
+    {
+      "id": "CMP-0002",
+      "title": "Overflowing garbage bin, Sector 17",
+      "citizenName": "Ananya Verma",
+      "category": "Sanitation",
+      "status": "in-progress",
+      "createdAt": "2026-07-23T14:42:00.000Z",
+      "description": "The community garbage bin near Sector 17 market has not been collected in 4 days and is now overflowing onto the pavement."
+    },
+    {
+      "id": "CMP-0003",
+      "title": "Pothole causing accidents",
+      "citizenName": "Mohammed Iqbal",
+      "category": "Roads",
+      "status": "open",
+      "createdAt": "2026-07-22T08:05:00.000Z",
+      "description": "A large pothole has formed on the inner ring road near the flyover, and two-wheelers have nearly skidded twice this week."
+    },
+    {
+      "id": "CMP-0004",
+      "title": "Water supply disruption",
+      "citizenName": "Priya Nair",
+      "category": "Utilities",
+      "status": "resolved",
+      "createdAt": "2026-07-18T11:20:00.000Z",
+      "description": "No water supply for two days in the Sector 22 residential block. Tanker was requested but never arrived."
+    },
+    {
+      "id": "CMP-0005",
+      "title": "Illegal construction noise",
+      "citizenName": "Sandeep Gill",
+      "category": "Noise",
+      "status": "in-progress",
+      "createdAt": "2026-07-21T19:30:00.000Z",
+      "description": "Construction work continuing well past permitted hours (past 10 PM) near the residential zone in Sector 9."
+    },
+    {
+      "id": "CMP-0006",
+      "title": "Stray dog aggression near school",
+      "citizenName": "Kavita Joshi",
+      "category": "Public Safety",
+      "status": "open",
+      "createdAt": "2026-07-25T07:50:00.000Z",
+      "description": "A pack of stray dogs has been aggressive toward children near the government school gate during morning hours."
+    },
+    {
+      "id": "CMP-0007",
+      "title": "Blocked stormwater drain",
+      "citizenName": "Harpreet Singh",
+      "category": "Sanitation",
+      "status": "resolved",
+      "createdAt": "2026-07-15T16:10:00.000Z",
+      "description": "Stormwater drain blocked with debris, causing waterlogging on the main road during the last rainfall."
+    },
+    {
+      "id": "CMP-0008",
+      "title": "Faded pedestrian crossing markings",
+      "citizenName": "Neha Chopra",
+      "category": "Roads",
+      "status": "open",
+      "createdAt": "2026-07-26T10:00:00.000Z",
+      "description": "Zebra crossing markings near the city hospital have completely faded, creating a safety hazard for pedestrians."
+    },
+    {
+      "id": "CMP-0009",
+      "title": "Public park equipment damaged",
+      "citizenName": "Arjun Malhotra",
+      "category": "Parks & Recreation",
+      "status": "in-progress",
+      "createdAt": "2026-07-20T13:25:00.000Z",
+      "description": "Children's swing set in the Sector 15 community park is broken and poses an injury risk."
+    },
+    {
+      "id": "CMP-0010",
+      "title": "Illegal dumping near river bank",
+      "citizenName": "Simran Kaur",
+      "category": "Sanitation",
+      "status": "open",
+      "createdAt": "2026-07-27T06:40:00.000Z",
+      "description": "Construction debris being illegally dumped along the river bank, affecting water quality and local wildlife."
+    },
+    {
+      "id": "CMP-0011",
+      "title": "Malfunctioning traffic signal",
+      "citizenName": "Vikram Desai",
+      "category": "Roads",
+      "status": "resolved",
+      "createdAt": "2026-07-12T09:00:00.000Z",
+      "description": "Traffic signal at the Sector 34 intersection was stuck on red for all directions, causing major congestion."
+    },
+    {
+      "id": "CMP-0012",
+      "title": "Unauthorized street vending blocking footpath",
+      "citizenName": "Meera Pillai",
+      "category": "Public Safety",
+      "status": "open",
+      "createdAt": "2026-07-28T12:15:00.000Z",
+      "description": "Street vendors have set up permanent stalls on the footpath near the metro station, forcing pedestrians onto the road."
+    }
+  ]
+}

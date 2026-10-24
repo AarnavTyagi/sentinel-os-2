@@ -1,0 +1,39 @@
+{
+  "name": "sentinel-os",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sentinel OS — One Platform to Monitor, Manage and Protect an Entire Smart City.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^6.28.0",
+    "axios": "^1.7.9",
+    "recharts": "^2.13.3",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^4.2.1",
+    "react-icons": "^5.3.0",
+    "@fontsource/plus-jakarta-sans": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.16"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}

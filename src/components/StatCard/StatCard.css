@@ -1,0 +1,136 @@
+/* src/components/StatCard/StatCard.css */
+
+.stat-card {
+  padding: var(--space-6);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle corner glow, reinforces the "live monitoring" feel without
+   competing with the number, which stays the focal point. */
+.stat-card::after {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 120px;
+  height: 120px;
+  border-radius: var(--radius-full);
+  background: var(--accent-primary);
+  opacity: 0.06;
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+/* ---------- Icon ---------- */
+.stat-card__icon-wrap {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.stat-card__icon-wrap--primary {
+  background: var(--accent-primary-muted);
+  color: var(--accent-primary);
+}
+
+.stat-card__icon-wrap--success {
+  background: var(--status-success-muted);
+  color: var(--status-success);
+}
+
+.stat-card__icon-wrap--warning {
+  background: var(--status-warning-muted);
+  color: var(--status-warning);
+}
+
+.stat-card__icon-wrap--danger {
+  background: var(--status-danger-muted);
+  color: var(--status-danger);
+}
+
+/* ---------- Body ---------- */
+.stat-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  flex: 1;
+}
+
+.stat-card__label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  font-weight: var(--fw-medium);
+}
+
+.stat-card__value-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-1);
+}
+
+.stat-card__value {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.stat-card__unit {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  font-weight: var(--fw-medium);
+}
+
+/* ---------- Trend ---------- */
+.stat-card__trend {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  margin-top: var(--space-1);
+}
+
+.stat-card__trend svg {
+  font-size: 0.85rem;
+}
+
+.stat-card__trend--success {
+  color: var(--status-success);
+}
+
+.stat-card__trend--danger {
+  color: var(--status-danger);
+}
+
+.stat-card__trend--neutral {
+  color: var(--text-tertiary);
+}
+
+.stat-card__trend-period {
+  color: var(--text-tertiary);
+  font-weight: var(--fw-regular);
+  margin-left: var(--space-1);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .stat-card {
+    padding: var(--space-5);
+  }
+
+  .stat-card__value {
+    font-size: var(--fs-xl);
+  }
+}

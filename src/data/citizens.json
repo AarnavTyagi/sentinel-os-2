@@ -1,0 +1,103 @@
+{
+  "growthTrend": [
+    { "name": "Week 1", "registrations": 42 },
+    { "name": "Week 2", "registrations": 58 },
+    { "name": "Week 3", "registrations": 49 },
+    { "name": "Week 4", "registrations": 67 },
+    { "name": "Week 5", "registrations": 71 },
+    { "name": "Week 6", "registrations": 64 },
+    { "name": "Week 7", "registrations": 83 }
+  ],
+  "records": [
+    {
+      "id": "CIT-0001",
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@email.com",
+      "phone": "+91 98765 43210",
+      "zone": "Sector 17",
+      "status": "active",
+      "registeredAt": "2026-06-02T10:00:00.000Z"
+    },
+    {
+      "id": "CIT-0002",
+      "name": "Ishita Rao",
+      "email": "ishita.rao@email.com",
+      "phone": "+91 91234 56780",
+      "zone": "Sector 22",
+      "status": "active",
+      "registeredAt": "2026-06-14T09:30:00.000Z"
+    },
+    {
+      "id": "CIT-0003",
+      "name": "Farhan Ali",
+      "email": "farhan.ali@email.com",
+      "phone": "+91 99887 76655",
+      "zone": "Sector 9",
+      "status": "pending",
+      "registeredAt": "2026-07-25T15:12:00.000Z"
+    },
+    {
+      "id": "CIT-0004",
+      "name": "Divya Krishnan",
+      "email": "divya.krishnan@email.com",
+      "phone": "+91 90909 80808",
+      "zone": "Sector 34",
+      "status": "active",
+      "registeredAt": "2026-05-28T12:45:00.000Z"
+    },
+    {
+      "id": "CIT-0005",
+      "name": "Aman Bhatia",
+      "email": "aman.bhatia@email.com",
+      "phone": "+91 97654 32109",
+      "zone": "Sector 12",
+      "status": "inactive",
+      "registeredAt": "2026-04-10T08:20:00.000Z"
+    },
+    {
+      "id": "CIT-0006",
+      "name": "Sneha Reddy",
+      "email": "sneha.reddy@email.com",
+      "phone": "+91 96543 21098",
+      "zone": "Sector 45",
+      "status": "active",
+      "registeredAt": "2026-07-27T17:05:00.000Z"
+    },
+    {
+      "id": "CIT-0007",
+      "name": "Karan Thakur",
+      "email": "karan.thakur@email.com",
+      "phone": "+91 95432 10987",
+      "zone": "Sector 17",
+      "status": "pending",
+      "registeredAt": "2026-07-26T11:40:00.000Z"
+    },
+    {
+      "id": "CIT-0008",
+      "name": "Pooja Iyer",
+      "email": "pooja.iyer@email.com",
+      "phone": "+91 94321 09876",
+      "zone": "Sector 22",
+      "status": "active",
+      "registeredAt": "2026-06-30T14:22:00.000Z"
+    },
+    {
+      "id": "CIT-0009",
+      "name": "Yash Kapoor",
+      "email": "yash.kapoor@email.com",
+      "phone": "+91 93210 98765",
+      "zone": "Sector 9",
+      "status": "active",
+      "registeredAt": "2026-07-05T09:10:00.000Z"
+    },
+    {
+      "id": "CIT-0010",
+      "name": "Nandini Bose",
+      "email": "nandini.bose@email.com",
+      "phone": "+91 92109 87654",
+      "zone": "Sector 34",
+      "status": "active",
+      "registeredAt": "2026-07-18T13:55:00.000Z"
+    }
+  ]
+}

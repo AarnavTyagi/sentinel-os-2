@@ -1,0 +1,5 @@
+# Sentinel OS — Smart City Management Dashboard
+# This is an internal administrative console; it should not be indexed.
+
+User-agent: *
+Disallow: /

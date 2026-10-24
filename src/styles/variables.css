@@ -1,0 +1,99 @@
+:root {
+  --bg-base: #0B0F1A;
+  --bg-elevated: #10151F;
+  --bg-sunken: #070A11;
+
+  --surface-glass: rgba(255, 255, 255, 0.04);
+  --surface-glass-hover: rgba(255, 255, 255, 0.06);
+  --surface-glass-active: rgba(255, 255, 255, 0.08);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-glass-strong: rgba(255, 255, 255, 0.14);
+
+  --accent-primary: #3B82F6;
+  --accent-primary-hover: #5B93F7;
+  --accent-primary-muted: rgba(59, 130, 246, 0.15);
+  --accent-secondary: #22D3EE;
+  --accent-gradient: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+
+  --status-success: #22C55E;
+  --status-success-muted: rgba(34, 197, 94, 0.15);
+  --status-warning: #F59E0B;
+  --status-warning-muted: rgba(245, 158, 11, 0.15);
+  --status-danger: #EF4444;
+  --status-danger-muted: rgba(239, 68, 68, 0.15);
+  --status-info: #3B82F6;
+  --status-info-muted: rgba(59, 130, 246, 0.15);
+
+  --text-primary: #E6EAF2;
+  --text-secondary: #8B95A7;
+  --text-tertiary: #5B6478;
+  --text-inverse: #0B0F1A;
+  --text-link: var(--accent-primary);
+
+  --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-base: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: 2.5rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  --lh-tight: 1.2;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.7;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-glow-primary: 0 0 24px rgba(59, 130, 246, 0.25);
+  --shadow-glow-danger: 0 0 24px rgba(239, 68, 68, 0.25);
+
+  --blur-glass: 16px;
+
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 76px;
+  --navbar-height: 68px;
+  --container-max: 1440px;
+
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.15s var(--ease-standard);
+  --transition-base: 0.25s var(--ease-standard);
+  --transition-slow: 0.4s var(--ease-out);
+
+  --z-base: 1;
+  --z-sidebar: 10;
+  --z-navbar: 20;
+  --z-dropdown: 30;
+  --z-modal-overlay: 40;
+  --z-modal: 50;
+  --z-toast: 60;
+  --z-tooltip: 70;
+}

@@ -1,0 +1,103 @@
+{
+  "7d": {
+    "resolutionRate": 78,
+    "resolutionTrend": 4,
+    "avgResponseTime": 16,
+    "responseTrend": -6,
+    "engagementRate": 62,
+    "engagementTrend": 3,
+    "serviceLoadTrend": [
+      { "name": "Mon", "complaints": 5, "traffic": 9, "hospitalAdmissions": 21 },
+      { "name": "Tue", "complaints": 8, "traffic": 14, "hospitalAdmissions": 18 },
+      { "name": "Wed", "complaints": 6, "traffic": 11, "hospitalAdmissions": 25 },
+      { "name": "Thu", "complaints": 10, "traffic": 18, "hospitalAdmissions": 19 },
+      { "name": "Fri", "complaints": 13, "traffic": 23, "hospitalAdmissions": 27 },
+      { "name": "Sat", "complaints": 9, "traffic": 16, "hospitalAdmissions": 22 },
+      { "name": "Sun", "complaints": 4, "traffic": 7, "hospitalAdmissions": 15 }
+    ],
+    "serviceDistribution": [
+      { "name": "Complaints", "value": 55, "color": "#F59E0B" },
+      { "name": "Traffic", "value": 98, "color": "#EF4444" },
+      { "name": "Hospitals", "value": 147, "color": "#3B82F6" }
+    ],
+    "resolutionByDept": [
+      { "name": "Sanitation", "avgDays": 2.1 },
+      { "name": "Roads", "avgDays": 4.6 },
+      { "name": "Utilities", "avgDays": 3.2 },
+      { "name": "Public Safety", "avgDays": 1.4 },
+      { "name": "Parks", "avgDays": 5.0 }
+    ],
+    "zonePerformance": [
+      { "name": "Sector 9", "filed": 8, "resolved": 6 },
+      { "name": "Sector 12", "filed": 11, "resolved": 9 },
+      { "name": "Sector 17", "filed": 14, "resolved": 10 },
+      { "name": "Sector 22", "filed": 9, "resolved": 8 },
+      { "name": "Sector 34", "filed": 6, "resolved": 5 }
+    ]
+  },
+  "30d": {
+    "resolutionRate": 71,
+    "resolutionTrend": 2,
+    "avgResponseTime": 19,
+    "responseTrend": -3,
+    "engagementRate": 58,
+    "engagementTrend": 7,
+    "serviceLoadTrend": [
+      { "name": "Week 1", "complaints": 34, "traffic": 61, "hospitalAdmissions": 142 },
+      { "name": "Week 2", "complaints": 41, "traffic": 78, "hospitalAdmissions": 138 },
+      { "name": "Week 3", "complaints": 38, "traffic": 69, "hospitalAdmissions": 155 },
+      { "name": "Week 4", "complaints": 47, "traffic": 84, "hospitalAdmissions": 149 }
+    ],
+    "serviceDistribution": [
+      { "name": "Complaints", "value": 160, "color": "#F59E0B" },
+      { "name": "Traffic", "value": 292, "color": "#EF4444" },
+      { "name": "Hospitals", "value": 584, "color": "#3B82F6" }
+    ],
+    "resolutionByDept": [
+      { "name": "Sanitation", "avgDays": 2.4 },
+      { "name": "Roads", "avgDays": 5.1 },
+      { "name": "Utilities", "avgDays": 3.6 },
+      { "name": "Public Safety", "avgDays": 1.8 },
+      { "name": "Parks", "avgDays": 5.7 }
+    ],
+    "zonePerformance": [
+      { "name": "Sector 9", "filed": 32, "resolved": 24 },
+      { "name": "Sector 12", "filed": 45, "resolved": 36 },
+      { "name": "Sector 17", "filed": 58, "resolved": 41 },
+      { "name": "Sector 22", "filed": 37, "resolved": 30 },
+      { "name": "Sector 34", "filed": 24, "resolved": 19 }
+    ]
+  },
+  "90d": {
+    "resolutionRate": 68,
+    "resolutionTrend": -1,
+    "avgResponseTime": 21,
+    "responseTrend": 2,
+    "engagementRate": 54,
+    "engagementTrend": 5,
+    "serviceLoadTrend": [
+      { "name": "Month 1", "complaints": 128, "traffic": 244, "hospitalAdmissions": 601 },
+      { "name": "Month 2", "complaints": 149, "traffic": 267, "hospitalAdmissions": 588 },
+      { "name": "Month 3", "complaints": 162, "traffic": 291, "hospitalAdmissions": 619 }
+    ],
+    "serviceDistribution": [
+      { "name": "Complaints", "value": 439, "color": "#F59E0B" },
+      { "name": "Traffic", "value": 802, "color": "#EF4444" },
+      { "name": "Hospitals", "value": 1808, "color": "#3B82F6" }
+    ],
+    "resolutionByDept": [
+      { "name": "Sanitation", "avgDays": 2.9 },
+      { "name": "Roads", "avgDays": 5.8 },
+      { "name": "Utilities", "avgDays": 4.1 },
+      { "name": "Public Safety", "avgDays": 2.2 },
+      { "name": "Parks", "avgDays": 6.3 }
+    ],
+    "zonePerformance": [
+      { "name": "Sector 9", "filed": 96, "resolved": 71 },
+      { "name": "Sector 12", "filed": 134, "resolved": 102 },
+      { "name": "Sector 17", "filed": 171, "resolved": 118 },
+      { "name": "Sector 22", "filed": 109, "resolved": 87 },
+      { "name": "Sector 34", "filed": 74, "resolved": 56 }
+    ]
+  }
+}

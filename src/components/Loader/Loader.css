@@ -1,0 +1,117 @@
+/* src/components/Loader/Loader.css */
+
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+/* ---------- Full-page overlay ---------- */
+.loader-fullpage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-base);
+  z-index: var(--z-modal);
+}
+
+/* ---------- Simple spinner ---------- */
+.loader-spinner {
+  display: inline-block;
+  border-radius: var(--radius-full);
+  border: 2.5px solid var(--border-glass-strong);
+  border-top-color: var(--accent-primary);
+}
+
+.loader-spinner--sm {
+  width: 16px;
+  height: 16px;
+  border-width: 2px;
+}
+
+.loader-spinner--md {
+  width: 28px;
+  height: 28px;
+}
+
+.loader-spinner--lg {
+  width: 44px;
+  height: 44px;
+  border-width: 3px;
+}
+
+/* ---------- Radar loader ---------- */
+.loader-radar {
+  position: relative;
+  border-radius: var(--radius-full);
+}
+
+.loader-radar--sm {
+  width: 48px;
+  height: 48px;
+}
+
+.loader-radar--md {
+  width: 80px;
+  height: 80px;
+}
+
+.loader-radar--lg {
+  width: 120px;
+  height: 120px;
+}
+
+.loader-radar__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--accent-primary);
+}
+
+.loader-radar__ring--outer {
+  opacity: 0.15;
+}
+
+.loader-radar__ring--mid {
+  inset: 22%;
+  opacity: 0.3;
+}
+
+.loader-radar__sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-full);
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 260deg,
+    var(--accent-primary) 300deg,
+    var(--accent-secondary) 360deg
+  );
+  -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
+  mask: radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
+  opacity: 0.85;
+}
+
+.loader-radar__dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--accent-secondary);
+  box-shadow: 0 0 10px var(--accent-secondary);
+  transform: translate(-50%, -50%);
+}
+
+/* ---------- Label ---------- */
+.loader__label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  font-weight: var(--fw-medium);
+}

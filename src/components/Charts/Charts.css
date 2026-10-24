@@ -1,0 +1,88 @@
+/* src/components/Charts/Charts.css
+   Shared wrapper + custom tooltip styling for all three chart types.
+   Recharts renders its own SVG internals, so this file only styles the
+   container and the custom tooltip component, not chart internals.
+*/
+
+.chart-container {
+  width: 100%;
+  position: relative;
+}
+
+.chart-container--pie {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---------- Center label (donut charts) ---------- */
+.chart-container__center-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  text-align: center;
+}
+
+.chart-container__center-value {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.chart-container__center-caption {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  margin-top: var(--space-1);
+}
+
+/* ---------- Custom tooltip ---------- */
+.chart-tooltip {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-glass-strong);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  box-shadow: var(--shadow-lg);
+  min-width: 140px;
+}
+
+.chart-tooltip__label {
+  font-size: var(--fs-xs);
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: var(--space-2);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.chart-tooltip__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-sm);
+  padding: 2px 0;
+}
+
+.chart-tooltip__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.chart-tooltip__name {
+  color: var(--text-secondary);
+  flex: 1;
+  white-space: nowrap;
+}
+
+.chart-tooltip__value {
+  color: var(--text-primary);
+  font-weight: var(--fw-semibold);
+}

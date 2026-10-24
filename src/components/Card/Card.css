@@ -1,0 +1,97 @@
+/* src/components/Card/Card.css */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ---------- Padding scale ---------- */
+.card--padding-none {
+  padding: 0;
+}
+
+.card--padding-sm {
+  padding: var(--space-4);
+}
+
+.card--padding-md {
+  padding: var(--space-6);
+}
+
+.card--padding-lg {
+  padding: var(--space-8);
+}
+
+/* ---------- Header ---------- */
+.card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.card__heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.card__title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  line-height: var(--lh-tight);
+}
+
+.card__subtitle {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: var(--lh-normal);
+}
+
+.card__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+/* ---------- Body ---------- */
+.card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+/* When padding is 'none' (e.g. a card wrapping a full-bleed map or table),
+   header still needs its own inset so it doesn't touch the card edges. */
+.card--padding-none .card__header {
+  padding: var(--space-6) var(--space-6) 0;
+  margin-bottom: var(--space-4);
+}
+
+.card--padding-none .card__body {
+  padding: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .card--padding-md {
+    padding: var(--space-4);
+  }
+
+  .card--padding-lg {
+    padding: var(--space-5);
+  }
+
+  .card__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .card__actions {
+    justify-content: flex-end;
+  }
+}
