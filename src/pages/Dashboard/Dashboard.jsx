@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { FiAlertCircle, FiActivity, FiUsers, FiThermometer } from 'react-icons/fi'
+import { FiAlertCircle, FiActivity, FiUsers } from 'react-icons/fi'
 import { FaHospital } from 'react-icons/fa'
 import StatCard from '@/components/StatCard'
 import Card from '@/components/Card'
@@ -13,6 +13,7 @@ import { getHospitalsOverview } from '@/services/hospitalService'
 import { getCitizenStats } from '@/services/citizenService'
 import { formatNumber } from '@/utils/helpers'
 import './Dashboard.css'
+import WeatherCard from '@/components/WeatherCard'
 
 /**
  * Landing screen after login — the single-glance overview of the whole
@@ -121,16 +122,13 @@ function Dashboard() {
       </div>
 
       {/* ---------- Temperature / environment strip (city sensor feel) ---------- */}
+      {/* ---------- Live weather ---------- */}
       <div className="dashboard__row dashboard__row--single">
-        <Card
-          title="Citizen Growth"
-          subtitle="New registrations over time"
-          actions={
-            <span className="dashboard__env-chip">
-              <FiThermometer /> Live sensor feed active
-            </span>
-          }
-        >
+        <WeatherCard />
+      </div>
+
+      <div className="dashboard__row dashboard__row--single">
+        <Card title="Citizen Growth" subtitle="New registrations over time">
           <LineChart
             data={citizens.growthTrend}
             lines={[{ key: 'registrations', label: 'Registrations', color: '#22D3EE' }]}

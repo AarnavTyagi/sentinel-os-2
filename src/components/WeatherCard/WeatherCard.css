@@ -1,0 +1,63 @@
+.weather { display: flex; flex-direction: column; gap: var(--space-4); }
+.weather__main { display: flex; align-items: center; gap: var(--space-4); }
+.weather__icon { font-size: 3rem; color: var(--accent-primary); flex-shrink: 0; }
+.weather__temp { font-size: 2.25rem; font-weight: 700; line-height: 1; color: var(--text-primary); margin: 0; }
+.weather__condition { color: var(--text-secondary); font-size: var(--fs-sm); margin: 4px 0 0; }
+
+.weather__facts { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.weather__fact {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+.weather__fact strong { color: var(--text-primary); font-weight: 600; }
+
+.weather__note {
+  margin: 0;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-sm);
+}
+.weather__note--warning { background: var(--status-warning-muted); color: var(--status-warning); }
+.weather__note--danger { background: var(--status-danger-muted); color: var(--status-danger); }
+
+.weather__refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid var(--border-glass);
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.weather__refresh:disabled { opacity: 0.5; cursor: default; }
+.weather__spin { animation: weather-spin 1s linear infinite; }
+@keyframes weather-spin { to { transform: rotate(360deg); } }
+
+.weather__state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  text-align: center;
+}
+.weather__state-icon { font-size: 1.75rem; color: var(--status-warning); }
+.weather__retry {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border-glass);
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+}
