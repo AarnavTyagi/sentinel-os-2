@@ -30,8 +30,8 @@ export function AuthProvider({ children }) {
       .finally(() => setInitializing(false))
   }, [])
 
-  const login = useCallback(async ({ email, password }) => {
-    const { user: loggedInUser, token } = await loginRequest({ email, password })
+      const login = useCallback(async ({ name, email, password }) => {
+    const { user: loggedInUser, token } = await loginRequest({ name, email, password })
     setStorage(AUTH_STORAGE_KEY, { token })
     setUser(loggedInUser)
     return loggedInUser

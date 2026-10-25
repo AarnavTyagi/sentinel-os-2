@@ -85,3 +85,8 @@
 .leaflet-control-attribution a {
   color: var(--text-secondary) !important;
 }
+/* OpenStreetMap tiles are light. This filter turns them into a dark map
+   to match the console theme, with no paid API key needed. */
+.city-map__container .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9);
+}
