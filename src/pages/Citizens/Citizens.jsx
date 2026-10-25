@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react'
-import { FiUsers, FiUserPlus, FiUserCheck, FiPlus } from 'react-icons/fi'
+import { FiUsers, FiUserPlus, FiUserCheck, FiPlus, FiDownload } from 'react-icons/fi'
 import Card from '@/components/Card'
 import StatCard from '@/components/StatCard'
 import Table from '@/components/Table'
@@ -13,6 +13,7 @@ import { getCitizensData, registerCitizen } from '@/services/citizenService'
 import { formatDate } from '@/utils/formatDate'
 import { validateEmail, validatePhone } from '@/utils/validators'
 import './Citizens.css'
+import { exportToCsv } from '@/utils/exportCsv'
 
 const STATUS_BADGE = {
   active: { tone: 'success', label: 'Active' },
@@ -128,7 +129,16 @@ function Citizens() {
         title="Citizen Directory"
         subtitle="Search and manage registered residents"
         actions={
+
           <>
+                      <Button
+              variant="secondary"
+              size="sm"
+              icon={FiDownload}
+              onClick={() => exportToCsv('citizens.csv', columns, filteredCitizens)}
+            >
+              Export CSV
+            </Button>
                         <PermissionGate action="create">
               <Button variant="primary" size="sm" icon={FiPlus} onClick={() => setAddModalOpen(true)}>
                 Register Citizen
@@ -137,7 +147,7 @@ function Citizens() {
           </>
         }
       >
-        <Table columns={columns} rows={filteredCitizens} loading={loading} emptyMessage="No citizens match your search" />
+        <Table columns={columns} rows={filteredCitizens} loading={loading} emptyMessage="No citizens match your search" pageSize={8}/>
       </Card>
 
       <Modal

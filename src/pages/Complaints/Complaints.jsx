@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react'
-import { FiPlus, FiAlertCircle, FiCheckCircle, FiClock } from 'react-icons/fi'
+import { FiPlus, FiDownload, FiAlertCircle, FiCheckCircle, FiClock } from 'react-icons/fi'
 import Card from '@/components/Card'
 import Table from '@/components/Table'
 import SearchBar from '@/components/SearchBar'
@@ -13,6 +13,7 @@ import { getComplaints, updateComplaintStatus, createComplaint } from '@/service
 import { validateRequired } from '@/utils/validators'
 import { formatDate } from '@/utils/formatDate'
 import './Complaints.css'
+import { exportToCsv } from '@/utils/exportCsv'
 
 const STATUS_FILTERS = [
   { key: 'all', label: 'All' },
@@ -143,12 +144,22 @@ async function handleCreateComplaint(e) {
       <Card
         title="Citizen Complaints"
         subtitle="File, track, and resolve service complaints across the city"
-                actions={
-          <PermissionGate action="create">
-            <Button variant="primary" size="sm" icon={FiPlus} onClick={() => setAddModalOpen(true)}>
-              New Complaint
+                        actions={
+          <>
+            <Button
+              variant="secondary"
+              size="sm"
+              icon={FiDownload}
+              onClick={() => exportToCsv('complaints.csv', columns, filteredRows)}
+            >
+              Export CSV
             </Button>
-          </PermissionGate>
+            <PermissionGate action="create">
+              <Button variant="primary" size="sm" icon={FiPlus} onClick={() => setAddModalOpen(true)}>
+                New Complaint
+              </Button>
+            </PermissionGate>
+          </>
         }
       >
         <div className="complaints__toolbar">
@@ -172,6 +183,7 @@ async function handleCreateComplaint(e) {
           loading={loading}
           emptyMessage="No complaints match your filters"
           onRowClick={setSelectedComplaint}
+          pageSize={8}
         />
       </Card>
 
