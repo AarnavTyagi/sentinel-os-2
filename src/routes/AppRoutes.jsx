@@ -11,6 +11,7 @@ import Analytics from '@/pages/Analytics/Analytics'
 import Settings from '@/pages/Settings/Settings'
 import NotFound from '@/pages/NotFound/NotFound'
 import { routes } from '@/constants/routes'
+import ProtectedRoute from '@/components/ProtectedRoute'
 
 const PAGE_COMPONENTS = {
   '/dashboard': Dashboard,
@@ -20,6 +21,10 @@ const PAGE_COMPONENTS = {
   '/citizens': Citizens,
   '/analytics': Analytics,
   '/settings': Settings,
+}
+// Pages that need a specific permission. Pages not listed here are open to every logged-in role.
+const ROUTE_PERMISSIONS = {
+  '/citizens': 'view_citizens',
 }
 
 /**
@@ -44,8 +49,22 @@ function AppRoutes() {
       <Route element={<MainLayout />}>
         <Route path="/" element={<Navigate to="/dashboard" replace />} />
         {routes.map((route) => {
-          const PageComponent = PAGE_COMPONENTS[route.path]
-          return <Route key={route.path} path={route.path} element={<PageComponent />} />
+                    const PageComponent = PAGE_COMPONENTS[route.path]
+          const requiredAction = ROUTE_PERMISSIONS[route.path]
+          const page = <PageComponent />
+          return (
+            <Route
+              key={route.path}
+              path={route.path}
+              element={
+                requiredAction ? (
+                  <ProtectedRoute action={requiredAction}>{page}</ProtectedRoute>
+                ) : (
+                  page
+                )
+              }
+            />
+          )
         })}
       </Route>
 

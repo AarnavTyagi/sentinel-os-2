@@ -40,9 +40,9 @@ export function AuthProvider({ children }) {
   const hasPermission = useCallback(
     (action) => {
       if (!user) return false
-      const rolePermissions = {
-        administrator: ['view', 'create', 'edit', 'resolve', 'delete', 'manage_users'],
-        supervisor: ['view', 'create', 'edit', 'resolve'],
+            const rolePermissions = {
+        administrator: ['view', 'view_citizens', 'create', 'edit', 'resolve', 'delete', 'manage_users'],
+        supervisor: ['view', 'view_citizens', 'create', 'edit', 'resolve'],
         viewer: ['view'],
       }
       return (rolePermissions[user.role] || []).includes(action)
