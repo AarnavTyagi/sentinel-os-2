@@ -1,20 +1,18 @@
-import { FiSearch, FiBell, FiSun, FiMoon, FiChevronDown, FiAlertTriangle, FiCheckCircle, FiActivity } from 'react-icons/fi'
+import { FiSearch, FiBell, FiSun, FiMoon, FiChevronDown } from 'react-icons/fi'
 import { useState, useRef, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTheme } from '@/hooks/useTheme'
 import { useAuth } from '@/hooks/useAuth'
+import { useAlerts } from '@/hooks/useAlerts'
 import './Navbar.css'
 
-const MOCK_ALERTS = [
-  { id: 1, icon: FiAlertTriangle, tone: 'danger', title: 'Critical traffic incident', message: 'Highway Exit 12 — overturned cargo truck', time: '5 min ago' },
-  { id: 2, icon: FiActivity, tone: 'warning', title: 'Hospital capacity warning', title2: '', message: 'Northgate Trauma Center below 10% bed availability', time: '22 min ago' },
-  { id: 3, icon: FiCheckCircle, tone: 'success', title: 'Complaint resolved', message: 'CMP-0011 — malfunctioning traffic signal', time: '1 hr ago' },
-]
+
 
 function Navbar({ pageTitle = 'Dashboard' }) {
   const { theme, toggleTheme } = useTheme()
   const { user, logout } = useAuth()
   const navigate = useNavigate()
+    const { alerts, readIds, unreadCount, refresh, markRead, markAllRead } = useAlerts()
   const [menuOpen, setMenuOpen] = useState(false)
   const [alertsOpen, setAlertsOpen] = useState(false)
   const menuRef = useRef(null)
@@ -49,37 +47,60 @@ function Navbar({ pageTitle = 'Dashboard' }) {
           {theme === 'dark' ? <FiSun /> : <FiMoon />}
         </button>
 
-        <div className="navbar__alerts" ref={alertsRef}>
+              <div className="navbar__alerts" ref={alertsRef}>
           <button
             className="navbar__icon-btn navbar__icon-btn--alert"
-            onClick={() => setAlertsOpen((o) => !o)}
-            aria-label="Notifications"
+            onClick={() => {
+              if (!alertsOpen) refresh()
+              setAlertsOpen((o) => !o)
+            }}
+            aria-label={`Notifications, ${unreadCount} unread`}
             aria-expanded={alertsOpen}
           >
             <FiBell />
-            <span className="navbar__alert-dot" />
+            {unreadCount > 0 && <span className="navbar__alert-badge">{unreadCount}</span>}
           </button>
 
           {alertsOpen && (
             <div className="navbar__alerts-panel anim-dropdown">
               <div className="navbar__alerts-header">
                 <span>Alerts</span>
-                <span className="navbar__alerts-count">{MOCK_ALERTS.length} new</span>
+                {unreadCount > 0 ? (
+                  <button type="button" className="navbar__alerts-markall" onClick={markAllRead}>
+                    Mark all read
+                  </button>
+                ) : (
+                  <span className="navbar__alerts-count">All read</span>
+                )}
               </div>
+
               <div className="navbar__alerts-list">
-                {MOCK_ALERTS.map((alert) => (
-                  <div className="navbar__alert-item" key={alert.id}>
+                {alerts.length === 0 && <p className="navbar__alerts-empty">No active alerts</p>}
+                {alerts.map((alert) => (
+                  <button
+                    type="button"
+                    key={alert.id}
+                    className={`navbar__alert-item navbar__alert-item--button ${
+                      readIds.includes(alert.id) ? 'navbar__alert-item--read' : ''
+                    }`}
+                    onClick={() => {
+                      markRead(alert.id)
+                      setAlertsOpen(false)
+                      navigate(alert.to)
+                    }}
+                  >
                     <span className={`navbar__alert-icon navbar__alert-icon--${alert.tone}`}>
                       <alert.icon />
                     </span>
-                    <div className="navbar__alert-body">
-                      <p className="navbar__alert-title">{alert.title}</p>
-                      <p className="navbar__alert-message">{alert.message}</p>
-                      <p className="navbar__alert-time">{alert.time}</p>
-                    </div>
-                  </div>
+                    <span className="navbar__alert-body">
+                      <span className="navbar__alert-title">{alert.title}</span>
+                      <span className="navbar__alert-message">{alert.message}</span>
+                    </span>
+                  </button>
                 ))}
               </div>
+
+              <p className="navbar__alerts-note">Computed from the sample city data</p>
             </div>
           )}
         </div>
