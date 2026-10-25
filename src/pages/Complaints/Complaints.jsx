@@ -5,6 +5,8 @@ import Table from '@/components/Table'
 import SearchBar from '@/components/SearchBar'
 import Button from '@/components/Button'
 import Modal from '@/components/Modal'
+import PermissionGate from '@/components/PermissionGate'
+import { useAuth } from '@/hooks/useAuth'
 import StatCard from '@/components/StatCard'
 import { useFetch } from '@/hooks/useFetch'
 import { getComplaints, updateComplaintStatus, createComplaint } from '@/services/complaintService'
@@ -32,6 +34,7 @@ const STATUS_BADGE = {
  * -> resolved). This is the FEE-II project's primary CRUD-style screen.
  */
 function Complaints() {
+    const { hasPermission } = useAuth()
   const { data: complaints, loading, setData: setComplaints } = useFetch(getComplaints)
 
   const [searchTerm, setSearchTerm] = useState('')
@@ -140,10 +143,12 @@ async function handleCreateComplaint(e) {
       <Card
         title="Citizen Complaints"
         subtitle="File, track, and resolve service complaints across the city"
-        actions={
-          <Button variant="primary" size="sm" icon={FiPlus} onClick={() => setAddModalOpen(true)}>
-           New Complaint
-           </Button>
+                actions={
+          <PermissionGate action="create">
+            <Button variant="primary" size="sm" icon={FiPlus} onClick={() => setAddModalOpen(true)}>
+              New Complaint
+            </Button>
+          </PermissionGate>
         }
       >
         <div className="complaints__toolbar">
@@ -176,7 +181,7 @@ async function handleCreateComplaint(e) {
         title={selectedComplaint?.title}
         size="md"
         footer={
-          selectedComplaint && (
+                    selectedComplaint && hasPermission('resolve') && (
             <>
               {selectedComplaint.status !== 'in-progress' && (
                 <Button

@@ -6,6 +6,7 @@ import Table from '@/components/Table'
 import SearchBar from '@/components/SearchBar'
 import Button from '@/components/Button'
 import Modal from '@/components/Modal'
+import PermissionGate from '@/components/PermissionGate'
 import { LineChart, PieChart } from '@/components/Charts'
 import { useFetch } from '@/hooks/useFetch'
 import { getCitizensData, registerCitizen } from '@/services/citizenService'
@@ -128,10 +129,11 @@ function Citizens() {
         subtitle="Search and manage registered residents"
         actions={
           <>
-            <SearchBar placeholder="Search by name, email, or zone..." onSearch={setSearchTerm} size="sm" />
-            <Button variant="primary" size="sm" icon={FiPlus} onClick={() => setAddModalOpen(true)}>
-              Register Citizen
-            </Button>
+                        <PermissionGate action="create">
+              <Button variant="primary" size="sm" icon={FiPlus} onClick={() => setAddModalOpen(true)}>
+                Register Citizen
+              </Button>
+            </PermissionGate>
           </>
         }
       >

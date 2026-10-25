@@ -6,3 +6,4 @@ Everything changed since Version 1 (tagged `v1.0` in Git).
 |---|---|---|---|---|
 | Version label | Sidebar said "Smart City Console" | Sidebar says "Mark-2" | React (JSX edit) | Easy to tell the two versions apart in a demo |
 | Data persistence | Complaints and citizens reset on every refresh | Data is saved and survives refresh | localStorage via a storage utility | Work is not lost, closer to a real system |
+| Role permissions | Role only changed a label; every user could create and resolve | Buttons are hidden based on the user's role | React Context, reusable PermissionGate component, conditional rendering | A viewer can no longer change city data, which is how real control rooms work |
