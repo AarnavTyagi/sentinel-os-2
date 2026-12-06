@@ -7,6 +7,7 @@ import Card from '@/components/Card'
 import Loader from '@/components/Loader'
 import { getCityWeather } from '@/services/weatherService'
 import './WeatherCard.css'
+import { config } from '@/config/env'
 
 const ICONS = {
   clear: FiSun,
@@ -63,7 +64,7 @@ function WeatherCard() {
   return (
     <Card
       title="City Weather"
-      subtitle="Chandigarh, live from Open-Meteo"
+      subtitle={`${config.cityName}, live from Open-Meteo`}
       actions={
         <button type="button" className="weather__refresh" onClick={load} disabled={loading} aria-label="Refresh weather">
           <FiRefreshCw className={loading ? 'weather__spin' : ''} />

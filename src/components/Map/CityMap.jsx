@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import './CityMap.css'
+import { config } from '@/config/env'
 
 // Leaflet's default marker icons reference image paths that break under
 // Vite's bundler (the paths resolve to nothing at build time). We replace
@@ -50,7 +51,7 @@ function MapViewController({ center, zoom }) {
  */
 function CityMap({
   markers = [],
-  center = [30.7333, 76.7794], // Chandigarh/Punjab region — plausible default city center for this project
+  center = [config.cityLat, config.cityLng],
   zoom = 12,
   height = 420,
   scrollWheelZoom = true,

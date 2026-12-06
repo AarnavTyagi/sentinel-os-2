@@ -1,4 +1,5 @@
 import axios from 'axios'
+import { config } from '@/config/env'
 
 /**
  * Weather service — genuinely live, unlike the other mock services.
@@ -13,7 +14,7 @@ import axios from 'axios'
  * own backend's API_BASE_URL.
  */
 const weatherClient = axios.create({
-  baseURL: 'https://api.open-meteo.com/v1',
+  baseURL: config.weatherApiUrl,
   timeout: 8000,
 })
 
@@ -47,8 +48,7 @@ function describeWeatherCode(code) {
  * coordinate. Defaults match CityMap's default center, so Dashboard's
  * "city sensor feed" reads as the same city being monitored elsewhere.
  */
-export async function getCityWeather(latitude = 30.7333, longitude = 76.7794) {
-  const { data } = await weatherClient.get('/forecast', {
+    export async function getCityWeather(latitude = config.cityLat, longitude = config.cityLng) {  const { data } = await weatherClient.get('/forecast', {
     params: {
       latitude,
       longitude,
