@@ -86,7 +86,7 @@ function Login() {
           </ul>
         </div>
 
-        <p className="login__showcase-foot">Mark-2 demo build. All city data is sample data.</p>
+        <p className="login__showcase-foot">Mark-3 demo build. All city data is sample data.</p>
       </aside>
 
       {/* ---------- Form panel ---------- */}

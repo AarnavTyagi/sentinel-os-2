@@ -22,8 +22,7 @@ function Sidebar() {
         {!collapsed && (
           <div className="sidebar__brand-text">
             <span className="sidebar__brand-name">Sentinel OS</span>
-            <span className="sidebar__brand-tagline">Mark-2</span>
-          </div>
+              <span className="sidebar__brand-tagline">Mark-3</span>          </div>
         )}
       </div>
 

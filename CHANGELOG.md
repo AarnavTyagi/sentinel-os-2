@@ -12,3 +12,9 @@ Everything changed since Version 1 (tagged `v1.0` in Git).
 | Tables | All rows on one page, no way to take data out | Pagination (8 per page) and CSV export of the currently filtered rows | Reusable Table component props, useMemo, useEffect, Blob and URL.createObjectURL browser APIs | Staff can work through long lists page by page and hand the data to other departments in Excel |
 | Weather | Weather service existed but was never shown; a "live sensor feed" label had no real data behind it | Live Chandigarh weather card with auto refresh, loading and error states, Retry button, and a rule-based operational note | Third-party REST API (Open-Meteo) via Axios, useEffect with cleanup, setInterval, async state handling | Weather directly affects traffic, drainage and hospital load, so operators get real conditions instead of a placeholder |
 | Loading and reliability | All pages in one bundle 933 kb, and one crash in any page blanked the whole app | Pages load on demand 389 kB, and a crash shows a recovery screen while the rest of the app keeps working | React.lazy, Suspense, code splitting, error boundary (class component), Vite build | Faster first load on slow networks, and a bug in one module no longer takes the control room offline |
+
+
+## Mark-3 (Evaluation III)
+
+| Feature | Mark-2 | Mark-3 | Technology used | Why it is better |
+|---|---|---|---|---|
