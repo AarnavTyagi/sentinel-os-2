@@ -18,3 +18,4 @@ Everything changed since Version 1 (tagged `v1.0` in Git).
 
 | Feature | Mark-2 | Mark-3 | Technology used | Why it is better |
 |---|---|---|---|---|
+| Automated tests | Everything checked by hand | 10 automated tests for the alert logic and permission gating, run with npm test | Vitest, React Testing Library, jsdom | Changes can be verified in seconds, and permission rules cannot silently break |
